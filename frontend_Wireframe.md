@@ -25,7 +25,10 @@ https://www.figma.com/file/C6InB7IIzegKe61xwDSuXm/mypage
 - 회원정보 비밀번호 확인창 보임 비밀번호 확인후
 ![](https://cdn.discordapp.com/attachments/840550010826915841/896640150015209512/MYPAGE-.png)
 https://www.figma.com/file/wMBU309wSdwNCK79qdONfq/회원정보-수정-비밀번호-확인?node-id=0%3A1
-- -> 회원정보 수정 페이지로 이동 -> 수정완료 버튼 
+- -> 회원정보 수정 페이지로 이동
+https://www.figma.com/file/ia6xrCnkaiyWsVWNDFxQ0H/회원정보수정창?node-id=0%3A1
+![](https://cdn.discordapp.com/attachments/840550010826915841/896643737726353458/a03b255ba4852a4a.png)
+- -> 수정완료 버튼 
 회원정보 탈퇴 / 탈퇴버튼 클릭시 -> 탈퇴 확인 모달 -> 회원 탈퇴 완료 후 -> 로그인전 메인페이지로 이동   
 
 
