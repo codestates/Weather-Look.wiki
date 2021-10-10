@@ -1,16 +1,19 @@
-### main
-https://www.figma.com/file/gqJp3kpsFaAu5n17azTkSi/main?node-id=0%3A1
-![](https://cdn.discordapp.com/attachments/840550010826915841/896625199523459112/min.png)
-로그인 전 
-메인페이지 날씨 기본지역은 서울/ 지역 검색 버튼 누르면 로그인 모달 등장/ 옷 추천 이미지 블러 처리 (로그인 이후 확인 가능합니다.)
-로그인 후 
-메인페이지 날씨 기본지역은 서울/지역 검색 바로 가능/ 옷 이미지 보임
+## main
 
-### login
+### 로그인 전 
+![](https://cdn.discordapp.com/attachments/840550010826915841/896631668478210128/before_login.png)
+- https://www.figma.com/file/SRjLRvhbZ8vfmOp3H3WsY9/main-before-login
+- 메인페이지 날씨 기본지역은 서울/ 지역 검색 버튼 누르면 로그인 모달 등장/ 옷 추천 이미지 블러 처리 (로그인 이후 확인 가능합니다.)
+### 로그인 후 
+![](https://cdn.discordapp.com/attachments/840550010826915841/896631663247900682/-.png)
+- https://www.figma.com/file/gqJp3kpsFaAu5n17azTkSi/main--login
+- 메인페이지 날씨 기본지역은 서울/지역 검색 바로 가능/ 옷 이미지 보임
+
+## login
 https://www.figma.com/file/8d3ZJmTsHS6Wj64Cjy335A/login-modal
 로그인 모달/회원가입 버튼 클릭시 -> 회원가입 페이지로 이동
 
-### mypage
+## mypage
 https://www.figma.com/file/C6InB7IIzegKe61xwDSuXm/mypage
 회원정보/ 회원정보 수정버튼 클릭시 -> 회원정보 비밀번호 확인창 보임 비밀번호 확인후 -> 회원정보 수정 페이지로 이동 -> 수정완료 버튼 
 회원정보 탈퇴 / 탈퇴버튼 클릭시 -> 탈퇴 확인 모달 -> 회원 탈퇴 완료 후 -> 로그인전 메인페이지로 이동   
