@@ -26,7 +26,7 @@
 ### front 
 - 회원 탈퇴시 확인 모달 제공
 
-##nightmare
+## nightmare
 nightmare부분은 first project엔 구현하지 않도록 하겠습니다. 
 - 우리동네 톡톡 (현재 유저 위치기반으로 글,이미지 포스트 기능)
 - 지역검색언어 한글로 변경 기능
