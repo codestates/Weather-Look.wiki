@@ -15,7 +15,7 @@ https://www.figma.com/file/8d3ZJmTsHS6Wj64Cjy335A/login(modal)
 로그인 모달/회원가입 버튼 클릭시 -> 회원가입 페이지로 이동
 
 ### signup
-![](https://cdn.discordapp.com/attachments/840550010826915841/896634364119625738/174929f53c8acc3f.png)
+![](https://cdn.discordapp.com/attachments/840550010826915841/896636209923751956/1.png)
 회원가입 / 이메일,비밀번호, 닉네임, 성별 모든 항목 유효성 체크 후 회원가입 버튼 클릭 -> 회원가입 완료 모달 -> 메인페이지 이동 
 
 ## mypage
