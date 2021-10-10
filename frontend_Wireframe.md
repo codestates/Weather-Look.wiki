@@ -10,17 +10,20 @@
 - 메인페이지 날씨 기본지역은 서울/지역 검색 바로 가능/ 옷 이미지 보임
 
 ## login
-https://www.figma.com/file/8d3ZJmTsHS6Wj64Cjy335A/login-modal
+https://www.figma.com/file/8d3ZJmTsHS6Wj64Cjy335A/login(modal)
+![](https://cdn.discordapp.com/attachments/840550010826915841/896633656959967332/login.png)
 로그인 모달/회원가입 버튼 클릭시 -> 회원가입 페이지로 이동
+
+### signup
+![](https://cdn.discordapp.com/attachments/840550010826915841/896634364119625738/174929f53c8acc3f.png)
+회원가입 / 이메일,비밀번호, 닉네임, 성별 모든 항목 유효성 체크 후 회원가입 버튼 클릭 -> 회원가입 완료 모달 -> 메인페이지 이동 
 
 ## mypage
 https://www.figma.com/file/C6InB7IIzegKe61xwDSuXm/mypage
 회원정보/ 회원정보 수정버튼 클릭시 -> 회원정보 비밀번호 확인창 보임 비밀번호 확인후 -> 회원정보 수정 페이지로 이동 -> 수정완료 버튼 
 회원정보 탈퇴 / 탈퇴버튼 클릭시 -> 탈퇴 확인 모달 -> 회원 탈퇴 완료 후 -> 로그인전 메인페이지로 이동   
 
-### signup
-https://www.figma.com/file/OKaoNCwdbaaOFrZk8c4P2Y/회원가입
-회원가입 / 이메일,비밀번호, 닉네임, 성별 모든 항목 유효성 체크 후 회원가입 버튼 클릭 -> 회원가입 완료 모달 -> 메인페이지 이동 
+
 
 ### 우리동네 톡톡 (4주차 기능 구현 예정)
 https://www.figma.com/file/YABq9yVoFxUJ56fygQMqmL/우리동네-톡톡
